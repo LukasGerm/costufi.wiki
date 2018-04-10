@@ -1,6 +1,4 @@
-# Settings
-
-### The `db` object
+## The `db` object
 
 Holds your database credentials.
 
@@ -20,15 +18,15 @@ Password of this user.
 
 The database you recently created.
 
-### `installed` property
+## `installed` property
 
 You should not modify this. This is set by the system itself.
 
-### `version` property
+## `version` property
 
 The version of costufi currently installed. You should also not modify this.
 
-### `title` property
+## `title` property
 
 Here you can set a custom title.
 
