@@ -1,5 +1,3 @@
-# Installation
-
 ### Node.js installation
 
 if you don't have node.js installed on your server, you could use [nvm](https://github.com/creationix/nvm) to download the latest version of Node.js.
