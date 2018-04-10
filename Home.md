@@ -7,4 +7,8 @@ You also can add Bills, which your customers can download.
 
 #### *Why should I use it?*
 It's free and easy. Don't you know the moments, when you can't decide where to put customers data?
+Costufi is the right choice. 
+
+
+Just test it [Demo](https://demo.costufi.de)
 
